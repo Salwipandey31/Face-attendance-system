@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+attendance.csv
+attendance_status.txt
+dataset/*
+.env
